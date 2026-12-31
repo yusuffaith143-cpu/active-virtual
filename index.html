@@ -1,234 +1,331 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ACTIVE VIRTUAL creates original virtual brand ambassadors and AI-powered advertising content for modern businesses.">
-  <meta name="theme-color" content="#101113">
-  <title>ACTIVE VIRTUAL — Virtual Talent. Real Brand Impact.</title>
-  <style>
-    :root{--ink:#101113;--panel:#17191c;--panel2:#202328;--ivory:#f4f1e9;--muted:#a9aaa5;--lime:#c6f36a;--line:rgba(244,241,233,.13);--max:1160px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--ivory);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.eyebrow{font-size:.72rem;letter-spacing:.17em;text-transform:uppercase;color:var(--lime);font-weight:750}.muted{color:var(--muted)}.section{padding:94px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:34px}.section-head h2{font-size:clamp(2rem,4vw,3.5rem);letter-spacing:-.055em;line-height:1.03;margin:12px 0 0;max-width:650px}.section-head p{max-width:360px;color:var(--muted);margin:0}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.logo{font-weight:950;letter-spacing:-.075em;font-size:1.35rem;white-space:nowrap}.logo span{color:var(--lime)}.nav-links{display:flex;align-items:center;gap:28px;font-size:.88rem;color:#d0d0ca}.nav-links a:hover{color:var(--lime)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;border-radius:4px;font-weight:800;font-size:.88rem;border:1px solid transparent;transition:.2s}.btn-primary{background:var(--lime);color:var(--ink)}.btn-primary:hover{background:#d7ff88;transform:translateY(-2px)}.btn-outline{border-color:rgba(244,241,233,.3);color:var(--ivory)}.btn-outline:hover{border-color:var(--lime);color:var(--lime)}.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--ivory);padding:9px 12px;border-radius:4px}
-    .hero{padding:84px 0 76px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:560px;height:560px;border-radius:50%;right:-190px;top:-180px;background:radial-gradient(circle,rgba(198,243,106,.13),transparent 68%);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;position:relative;z-index:1}.hero h1{font-size:clamp(3.4rem,7.4vw,6.8rem);letter-spacing:-.085em;line-height:.91;margin:22px 0 25px;max-width:720px}.hero h1 em{font-style:normal;color:var(--lime)}.hero-copy{font-size:1.08rem;color:#c1c2bc;max-width:540px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.hero-note{display:flex;gap:12px;align-items:center;color:var(--muted);font-size:.78rem;margin-top:28px}.dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 14px var(--lime)}
-    .hero-art{min-height:480px;position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center}.art-card{height:390px;border-radius:7px;position:relative;overflow:hidden;background:linear-gradient(155deg,#59615a,#242a28 52%,#121415);border:1px solid rgba(255,255,255,.12)}.art-card.second{height:330px;margin-top:70px;background:linear-gradient(155deg,#7c705d,#36332d 55%,#171716)}.art-card:before{content:"";position:absolute;width:220px;height:290px;left:50%;top:48px;transform:translateX(-50%);border-radius:48% 48% 36% 36%;background:linear-gradient(145deg,#d4a47f,#6f4937 68%);box-shadow:0 30px 60px rgba(0,0,0,.35)}.art-card:after{content:"";position:absolute;width:250px;height:210px;left:50%;top:5px;transform:translateX(-50%);border-radius:50% 50% 34% 34%;background:radial-gradient(ellipse at 50% 35%,#151515 0 50%,#090a0a 72%);clip-path:ellipse(50% 50% at 50% 35%)}.art-card.second:before{background:linear-gradient(145deg,#8b6048,#3c2720)}.art-card.second:after{background:radial-gradient(ellipse at 50% 35%,#25201c 0 52%,#111 74%)}.art-label{position:absolute;z-index:2;left:18px;right:18px;bottom:17px;display:flex;justify-content:space-between;align-items:end}.art-label strong{display:block;font-size:1.1rem}.art-label small{color:#d1d0c8}.art-index{font-size:.72rem;color:var(--lime);letter-spacing:.12em}.floating-tag{position:absolute;z-index:3;top:35px;left:-20px;background:var(--lime);color:var(--ink);padding:12px 15px;font-weight:850;font-size:.75rem;transform:rotate(-4deg);box-shadow:0 12px 30px #0005}
-    .trust-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}.trust-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:#c4c5be;font-size:.77rem;letter-spacing:.08em;text-transform:uppercase}.trust-inner span:first-child{color:var(--lime)}
-    .talent-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.talent{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden}.portrait{height:320px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 25%,#778174,#303a35 58%,#1a201e)}.portrait.p2{background:radial-gradient(circle at 50% 25%,#a18b70,#51483c 58%,#211f1a)}.portrait.p3{background:radial-gradient(circle at 50% 25%,#786b77,#38303b 58%,#1c191f)}.portrait.p4{background:radial-gradient(circle at 50% 25%,#71808b,#343d45 58%,#191e23)}.portrait:before{content:"";position:absolute;width:158px;height:205px;left:50%;top:72px;transform:translateX(-50%);border-radius:47% 47% 40% 40%;background:linear-gradient(135deg,#d7a27e,#754b39);box-shadow:0 24px 40px #0005}.portrait:after{content:"";position:absolute;width:190px;height:190px;left:50%;top:26px;transform:translateX(-50%);border-radius:50%;background:#171615;clip-path:ellipse(50% 48% at 50% 38%)}.p2:before{background:linear-gradient(135deg,#9a654a,#4b3028)}.p2:after{background:#171514;clip-path:ellipse(54% 54% at 50% 38%)}.p3:before{background:linear-gradient(135deg,#d0a17e,#76513e)}.p3:after{background:#211b22;clip-path:ellipse(56% 58% at 50% 37%)}.p4:before{background:linear-gradient(135deg,#b77f5f,#57382d)}.p4:after{background:#17191c;clip-path:ellipse(55% 56% at 50% 37%)}.portrait-tag{position:absolute;z-index:2;top:15px;left:15px;padding:7px 10px;background:#101113cc;border:1px solid #ffffff2b;border-radius:2px;font-size:.65rem;letter-spacing:.1em;text-transform:uppercase}.talent-info{padding:20px}.talent-info h3{margin:0;font-size:1.3rem;letter-spacing:-.035em}.talent-info p{margin:6px 0 16px;color:var(--muted);font-size:.87rem}.talent-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:14px;font-size:.75rem;color:#d6d6d0}.talent-foot a{color:var(--lime);font-weight:800}
-    .services{background:var(--ivory);color:var(--ink)}.services .eyebrow{color:#566b2b}.services .section-head p{color:#66675f}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#d4d1c8;border:1px solid #d4d1c8}.service{background:var(--ivory);padding:28px;min-height:235px}.service-num{font-size:.72rem;color:#687b3d;font-weight:850;letter-spacing:.12em}.service h3{font-size:1.35rem;letter-spacing:-.04em;margin:35px 0 10px}.service p{color:#62635d;font-size:.9rem;margin:0}
-    .work-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:18px}.work-feature,.work-small{border:1px solid var(--line);background:var(--panel);border-radius:6px;overflow:hidden}.work-visual{min-height:330px;background:linear-gradient(135deg,#37453d,#1a211e 60%,#111);position:relative;display:flex;align-items:end;padding:25px}.work-visual:before{content:"";position:absolute;width:190px;height:245px;left:50%;top:28px;transform:translateX(-50%);border-radius:48% 48% 36% 36%;background:linear-gradient(145deg,#d7a47d,#704a37);box-shadow:0 20px 50px #0007}.work-visual:after{content:"";position:absolute;width:230px;height:170px;left:50%;top:5px;transform:translateX(-50%);border-radius:50%;background:#171414;clip-path:ellipse(50% 50% at 50% 35%)}.play{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:var(--ink);font-size:1.2rem}.work-feature video{display:block;width:100%;aspect-ratio:9/16;max-height:620px;object-fit:contain;background:#080909}.work-caption{padding:20px}.work-caption h3{margin:0 0 5px}.work-caption p{margin:0;color:var(--muted);font-size:.86rem}.work-stack{display:grid;gap:18px}.work-small .work-visual{min-height:150px;background:linear-gradient(135deg,#776b55,#28241e)}.work-small .work-visual:before{width:100px;height:130px;top:22px}.work-small .work-visual:after{width:130px;height:100px;top:8px}
-    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:22px;border:1px solid var(--line);border-radius:5px;background:var(--panel)}.step span{color:var(--lime);font-weight:850;font-size:.75rem}.step h3{font-size:1.05rem;margin:27px 0 8px}.step p{color:var(--muted);font-size:.85rem;margin:0}
-    .pricing{background:#17191c}.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.price-card{border:1px solid var(--line);padding:25px;border-radius:6px;background:#101113}.price-card.featured{border-color:var(--lime);position:relative}.popular{display:inline-block;background:var(--lime);color:var(--ink);padding:5px 8px;font-size:.65rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase}.price-card h3{font-size:1.25rem;margin:20px 0 5px}.price{font-size:2.25rem;font-weight:900;letter-spacing:-.06em;margin:12px 0}.price small{font-size:.75rem;letter-spacing:0;color:var(--muted);font-weight:500}.price-card p{color:var(--muted);font-size:.86rem;min-height:48px}.price-card ul{padding:0 0 0 18px;color:#d7d8d1;font-size:.85rem;min-height:105px}.price-card li{margin:8px 0}.price-card .btn{width:100%;margin-top:12px}.fineprint{font-size:.75rem;color:var(--muted);margin-top:18px}
-    .pricing-controls{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:-8px 0 24px;flex-wrap:wrap}.pricing-tabs,.currency-switch{display:flex;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#101113}.pricing-tab,.currency-btn{border:0;background:transparent;color:var(--muted);padding:11px 14px;font-size:.78rem;font-weight:800;cursor:pointer}.pricing-tab{border-right:1px solid var(--line)}.pricing-tab:last-child{border-right:0}.pricing-tab.active,.currency-btn.active{background:var(--lime);color:var(--ink)}.currency-btn{border-right:1px solid var(--line)}.currency-btn:last-child{border-right:0}.pricing-panel[hidden]{display:none}.cinematic-grid{grid-template-columns:repeat(3,1fr)}.cinematic-card h3{margin-top:14px}.cinematic-card .delivery{color:var(--lime);font-size:.78rem;font-weight:800;margin:8px 0 14px}.concept-list{list-style:none!important;padding:0!important;margin:0 0 12px!important;min-height:0!important}.concept-list li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:11px 0;margin:0!important}.concept-list li:first-child{border-top:0}.concept-name{color:#d7d8d1}.concept-price{font-weight:900;white-space:nowrap}.cinematic-card .btn{margin-top:12px}.pricing-terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;border-top:1px solid var(--line);margin-top:20px;padding-top:16px;color:var(--muted);font-size:.78rem}.pricing-terms span::before{content:"• ";color:var(--lime)}
-    .concept-action{color:var(--lime);font-size:.72rem;font-weight:900;white-space:nowrap}.concept-action:hover{text-decoration:underline}.concept-list li{align-items:flex-start;flex-wrap:wrap}.concept-name{flex:1 1 145px}.concept-price{margin-left:auto}.concept-action{flex-basis:100%;text-align:right}
-    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px}.contact-copy h2{font-size:clamp(2.5rem,5vw,4.4rem);line-height:.98;letter-spacing:-.07em;margin:15px 0}.contact-copy p{color:var(--muted);max-width:400px}.contact-review{margin-top:24px}.contact-form{display:grid;gap:13px}.field{display:grid;gap:7px}.field label{font-size:.75rem;color:#c6c7c0;font-weight:700}.field input,.field textarea,.field select{width:100%;padding:14px;background:var(--panel);border:1px solid var(--line);color:var(--ivory);border-radius:4px;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--lime)}.field textarea{min-height:110px;resize:vertical}.footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.78rem}.footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer .logo{color:var(--ivory);font-size:1.4rem}.footer-review{color:var(--lime);font-weight:800}.footer-review:hover{text-decoration:underline}
-    @media(max-width:800px){.nav-links{display:none;position:absolute;top:78px;left:0;right:0;padding:22px 20px;background:#17191c;z-index:10;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.menu-btn{display:block}.nav .btn{display:none}.hero{padding:62px 0 55px}.hero-grid{grid-template-columns:1fr;gap:25px}.hero-art{min-height:370px;max-width:540px;width:100%;margin:auto}.art-card{height:310px}.art-card.second{height:270px;margin-top:55px}.art-card:before{width:165px;height:220px;top:43px}.art-card:after{width:190px;height:165px}.section{padding:70px 0}.section-head{display:block}.section-head p{margin-top:16px}.talent-grid{grid-template-columns:repeat(2,1fr)}.service-grid,.price-grid{grid-template-columns:1fr 1fr}.work-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.contact-grid{grid-template-columns:1fr;gap:28px}}
-    @media(max-width:520px){.wrap{width:min(var(--max),calc(100% - 30px))}.hero h1{font-size:3.45rem}.hero-copy{font-size:.98rem}.hero-art{min-height:300px;gap:8px}.art-card{height:255px}.art-card.second{height:220px;margin-top:45px}.art-card:before{width:125px;height:175px;top:38px}.art-card:after{width:150px;height:135px;top:5px}.floating-tag{left:-4px;top:15px;font-size:.63rem}.talent-grid,.service-grid,.price-grid,.steps{grid-template-columns:1fr}.portrait{height:290px}.service{min-height:190px}.service h3{margin-top:22px}.price-card ul{min-height:0}.trust-inner{font-size:.65rem}.work-visual{min-height:260px}.contact-copy h2{font-size:3rem}}
-    .portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}.portrait:before,.portrait:after{content:none}
-    .art-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}.art-card:before,.art-card:after{content:none}
-    @media(max-width:520px){.pricing-controls{align-items:stretch}.pricing-tabs{width:100%}.pricing-tab{flex:1;padding:11px 8px}.currency-switch{margin-left:auto}.pricing-terms{grid-template-columns:1fr}}
-    .testimonials-empty{max-width:760px;margin:0 auto;padding:clamp(22px,4vw,36px);border:1px solid var(--line);border-radius:6px;background:var(--panel);text-align:center}.testimonials-empty h3{margin:0 0 9px;font-size:clamp(1.25rem,2.5vw,1.65rem);letter-spacing:-.035em}.testimonials-empty p{max-width:590px;margin:0 auto;color:var(--muted)}.testimonials-action{margin-top:28px}.testimonials-action .btn{min-width:170px}
-    .ugc-grid{grid-template-columns:repeat(4,1fr)}
-    @media(max-width:800px){.ugc-grid{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:520px){.ugc-grid{grid-template-columns:1fr}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Active Virtual — Virtual Influencer and AI Creative Agency</title>
+<meta name="description" content="Active Virtual is a Virtual Influencer and AI Creative Agency. Virtual talent. Real brand impact. AI UGC videos, virtual brand spokespersons, cinematic storytelling advertisements and fashion and lifestyle campaigns.">
+<link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <header class="wrap">
-    <nav class="nav" aria-label="Main navigation">
-      <a class="logo" href="#home" aria-label="ACTIVE VIRTUAL home">ACTIVE<span>.</span> VIRTUAL</a>
-      <div class="nav-links" id="navLinks">
-        <a href="#talent">Meet the talent</a><a href="#services">What we do</a><a href="#work">Our work</a><a href="#pricing">Packages</a><a href="#contact">Contact</a>
-      </div>
-      <a class="btn btn-primary" href="#contact">Start a project ↗</a>
-      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
-    </nav>
-  </header>
-  <main>
-    <section class="hero" id="home"><div class="wrap hero-grid">
-      <div>
-        <div class="eyebrow">Virtual talent · Commercial creativity</div>
-        <h1>PEOPLE.<br><em>REIMAGINED.</em><br>BRANDS.<br>ELEVATED.</h1>
-        <p class="hero-copy">Meet your next brand ambassador. ACTIVE VIRTUAL creates original virtual personalities and AI-powered advertising content that helps modern brands show up consistently.</p>
-        <div class="hero-actions"><a class="btn btn-primary" href="#talent">Explore our talent ↗</a><a class="btn btn-outline" href="#work">See what we create</a></div>
-        <div class="hero-note"><span class="dot"></span> Based in Lagos. Creating for brands everywhere.</div>
-      </div>
-      <div class="hero-art" aria-label="Fiona and Mark virtual talent portraits">
-        <div class="floating-tag">YOUR BRAND. YOUR NEXT FACE.</div>
-        <div class="art-card"><img src="assets/characters/fiona.jpeg" alt="Fiona"><div class="art-label"><div><strong>FIONA</strong><small>Beauty & lifestyle</small></div><span class="art-index">AV / 001</span></div></div>
-        <div class="art-card second"><img src="assets/characters/mark.jpeg" alt="Mark"><div class="art-label"><div><strong>MARK</strong><small>Tech & culture</small></div><span class="art-index">AV / 002</span></div></div>
-      </div>
-    </div></section>
-    <div class="trust-strip"><div class="wrap trust-inner"><span>Digital-first talent</span><span>Product storytelling</span><span>Made for social platforms</span><span>Nigeria · Worldwide</span></div></div>
+<div class="preview-banner">Preview for Cindy&rsquo;s approval &mdash; not live yet.</div>
 
-    <section class="section" id="talent"><div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">The talent roster</div><h2>Meet the faces<br>behind the stories.</h2></div><p>Meet our four founding virtual personalities. Their profile images are temporary design placeholders until their final AI identities are approved.</p></div>
-      <div class="talent-grid">
-        <article class="talent"><div class="portrait"><img src="assets/characters/fiona.jpeg" alt="Fiona"><span class="portrait-tag">Profile concept · 001</span></div><div class="talent-info"><h3>Fiona</h3><p>Beauty, skincare & lifestyle</p><div class="talent-foot"><span>Female · Virtual personality</span><a href="#contact">Enquire ↗</a></div></div></article>
-        <article class="talent"><div class="portrait p2"><img src="assets/characters/nene.jpeg" alt="Nene"><span class="portrait-tag">Profile concept · 002</span></div><div class="talent-info"><h3>Nene</h3><p>Fashion, food & everyday products</p><div class="talent-foot"><span>Female · Virtual personality</span><a href="#contact">Enquire ↗</a></div></div></article>
-        <article class="talent"><div class="portrait p3"><img src="assets/characters/mark.jpeg" alt="Mark"><span class="portrait-tag">Profile concept · 003</span></div><div class="talent-info"><h3>Mark</h3><p>Technology, gadgets & modern living</p><div class="talent-foot"><span>Male · Virtual personality</span><a href="#contact">Enquire ↗</a></div></div></article>
-        <article class="talent"><div class="portrait p4"><img src="assets/characters/lawson.jpeg" alt="Lawson"><span class="portrait-tag">Profile concept · 004</span></div><div class="talent-info"><h3>Lawson</h3><p>Business, education & professional brands</p><div class="talent-foot"><span>Male · Virtual personality</span><a href="#contact">Enquire ↗</a></div></div></article>
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Active Virtual home">ACTIVE<span>VIRTUAL</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
+  <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+    <a href="#services">Services</a>
+    <a href="#talent">Talent</a>
+    <a href="#work">Selected Work</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+    <a class="nav-cta" href="https://wa.me/2348134835633?text=Hello%20Active%20Virtual%2C%20I%20would%20like%20to%20enquire%20about%20a%20video%20for%20my%20brand." target="_blank" rel="noopener">WhatsApp us</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Virtual Influencer and AI Creative Agency</p>
+      <h1>Virtual talent.<br>Real brand impact.</h1>
+      <p class="hero-lede">Active Virtual creates advertising content with established virtual personalities and AI-powered production &mdash; from short-form product videos to cinematic campaign films for businesses, entrepreneurs, product brands and established companies.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#work">Watch our work</a>
+        <a class="btn btn-ghost" href="#contact">Start an enquiry</a>
       </div>
-      <p class="fineprint">Talent portraits are temporary visual placeholders, not final AI-generated identities. Fiona, Nene, Mark and Lawson will receive approved, consistent faces and voices before the public launch.</p>
-    </div></section>
+      <p class="hero-from">AI UGC videos from <strong data-ngn="&#8358;30,000" data-usd="$20">&#8358;30,000</strong> &middot; Cinematic advertisements from <strong data-ngn="&#8358;100,000" data-usd="$70">&#8358;100,000</strong></p>
+    </div>
+    <div class="hero-portraits" aria-label="Active Virtual talent">
+      <figure><img src="assets/images/fiona.jpg" alt="Fiona, Active Virtual beauty and lifestyle talent" loading="eager"><figcaption>Fiona</figcaption></figure>
+      <figure><img src="assets/images/nene.jpg" alt="Nene, Active Virtual fashion and everyday products talent" loading="eager"><figcaption>Nene</figcaption></figure>
+      <figure><img src="assets/images/mark.jpg" alt="Mark, Active Virtual technology and gadgets talent" loading="eager"><figcaption>Mark</figcaption></figure>
+      <figure><img src="assets/images/lawson.jpg" alt="Lawson, Active Virtual business and professional brands talent" loading="eager"><figcaption>Lawson</figcaption></figure>
+    </div>
+  </section>
 
-    <section class="section services" id="services"><div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">What we do</div><h2>One creative partner.<br>More ways to show up.</h2></div><p>From a single product video to an ongoing content partnership, we make virtual talent work for your marketing.</p></div>
-      <div class="service-grid">
-        <article class="service"><span class="service-num">01 / VIRTUAL TALENT</span><h3>Brand ambassadors</h3><p>Distinctive digital personalities for campaigns, product explainers and consistent brand presentation.</p></article>
-        <article class="service"><span class="service-num">02 / VIDEO PRODUCTION</span><h3>AI UGC advertisements</h3><p>Short-form spokesperson videos, product demonstrations, hooks and social-first ad variations.</p></article>
-        <article class="service"><span class="service-num">03 / ONGOING CONTENT</span><h3>Monthly content</h3><p>A dependable stream of fresh creative assets for brands that need to publish and test regularly.</p></article>
-      </div>
-    </div></section>
+  <!-- MOVING HEADLINE -->
+  <div class="marquee" id="marquee" aria-label="Virtual talent, real brand impact: AI UGC videos, virtual brand spokespersons, cinematic advertisements and fashion campaigns">
+    <div class="marquee-track" aria-hidden="true">
+      <span>VIRTUAL TALENT &mdash; REAL BRAND IMPACT &mdash; AI UGC VIDEOS &mdash; VIRTUAL BRAND SPOKESPERSONS &mdash; CINEMATIC ADVERTISEMENTS &mdash; FASHION CAMPAIGNS &mdash;&nbsp;</span>
+      <span>VIRTUAL TALENT &mdash; REAL BRAND IMPACT &mdash; AI UGC VIDEOS &mdash; VIRTUAL BRAND SPOKESPERSONS &mdash; CINEMATIC ADVERTISEMENTS &mdash; FASHION CAMPAIGNS &mdash;&nbsp;</span>
+    </div>
+  </div>
 
-    <section class="section" id="work"><div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">Selected work</div><h2>Made to stop<br>the scroll.</h2></div><p>Our portfolio will feature finished client work and clearly labelled studio demonstrations. No invented testimonials or performance claims.</p></div>
-      <div class="work-grid"><div class="work-stack"><article class="work-feature"><video controls playsinline preload="metadata"><source src="assets/videos/nene-fashion-demo-18s.mp4.mp4" type="video/mp4">Your browser does not support HTML video.</video><div class="work-caption"><h3>Nene — Fashion &amp; Lifestyle</h3><p>Virtual talent demonstration · Product presentation</p></div></article><article class="work-feature"><video controls playsinline preload="metadata"><source src="assets/videos/fiona-beauty-ugc-demo.mp4" type="video/mp4">Your browser does not support HTML video.</video><div class="work-caption"><h3>Fiona – Beauty UGC Demonstration</h3><p class="fineprint">Independent creative demonstration. Not commissioned by or affiliated with the featured brand.</p></div></article></div><div class="work-stack"><article class="work-feature"><video controls playsinline preload="metadata"><source src="assets/videos/mark-mutant-ears-cinematic.mp4" type="video/mp4">Your browser does not support HTML video.</video><div class="work-caption"><div class="eyebrow">Cinematic Brand Films</div><h3>Mutant Ears</h3><p>Character: Mark · Studio demonstration<br>A surreal technology advert showing how music transforms an ordinary morning commute.</p></div></article><article class="work-small"><div class="work-visual"><span class="play">▶</span></div><div class="work-caption"><h3>Beauty brand story</h3><p>Studio demonstration · Coming soon</p></div></article><article class="work-small"><div class="work-visual"><span class="play">▶</span></div><div class="work-caption"><h3>Tech made simple</h3><p>Studio demonstration · Coming soon</p></div></article></div></div>
-      <p class="fineprint">Studio demonstrations showcase the creative capabilities of ACTIVE VIRTUAL and its virtual talent.</p>
-    </div></section>
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <p class="eyebrow">What we do</p>
+    <h2>Four ways we put a face on your brand</h2>
+    <div class="card-grid">
+      <article class="card">
+        <img src="assets/images/poster-fiona-beauty.jpg" alt="Still from Fiona's beauty UGC demonstration" loading="lazy">
+        <h3>AI UGC Videos</h3>
+        <p>AI-generated product videos featuring our virtual talents &mdash; product demonstrations, promotional videos and social media content that feels personal, not produced.</p>
+        <button class="btn btn-small enquire" data-service="AI UGC Video">Enquire about AI UGC</button>
+      </article>
+      <article class="card">
+        <img src="assets/images/lawson.jpg" alt="Lawson, virtual brand spokesperson" loading="lazy">
+        <h3>Virtual Brand Spokespersons</h3>
+        <p>Consistent virtual personalities your brand can return to again and again &mdash; to represent products, communicate with customers and build a recognisable brand identity.</p>
+        <button class="btn btn-small enquire" data-service="Virtual Brand Spokesperson">Enquire about a spokesperson</button>
+      </article>
+      <article class="card">
+        <img src="assets/images/poster-mark-mutant-ears.jpg" alt="Still from Mark's Mutant Ears cinematic concept advert" loading="lazy">
+        <h3>Cinematic Storytelling Advertisements</h3>
+        <p>Original AI-powered commercials with concepts, scripts, creative direction, multiple scenes and characters, editing and sound design. More elaborate than standard UGC.</p>
+        <button class="btn btn-small enquire" data-service="Cinematic Advertisement">Enquire about a cinematic advert</button>
+      </article>
+      <article class="card">
+        <img src="assets/images/poster-fashion-campaign.jpg" alt="Still from the Active Virtual multi-model fashion campaign" loading="lazy">
+        <h3>Fashion and Lifestyle Campaigns</h3>
+        <p>AI-powered fashion, beauty and lifestyle campaigns featuring virtual models, product styling, multiple looks and cinematic visual storytelling.</p>
+        <button class="btn btn-small enquire" data-service="Fashion and Lifestyle Campaign">Enquire about a fashion campaign</button>
+      </article>
+    </div>
+  </section>
 
-    <section class="section"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Simple process</div><h2>From brief to<br>brand-ready content.</h2></div><p>A clear process keeps projects focused, approvals simple and delivery predictable.</p></div>
-      <div class="steps"><article class="step"><span>STEP 01</span><h3>Choose your talent</h3><p>Explore the roster or tell us the personality your brand needs.</p></article><article class="step"><span>STEP 02</span><h3>Share your brief</h3><p>Send your product details, audience, key message and references.</p></article><article class="step"><span>STEP 03</span><h3>Review the draft</h3><p>We create the video and share it for your feedback and approval.</p></article><article class="step"><span>STEP 04</span><h3>Receive your content</h3><p>Get your approved, edited files ready for your agreed channels.</p></article></div>
-    </div></section>
+  <!-- TALENT -->
+  <section class="section" id="talent">
+    <p class="eyebrow">The talent</p>
+    <h2>Established faces your customers can recognise</h2>
+    <p class="section-lede">Our virtual talents are finalised, consistent personalities &mdash; not placeholders. The same face can front your launch, your follow-up and your next campaign.</p>
+    <div class="card-grid talent-grid">
+      <article class="card talent-card">
+        <img src="assets/images/fiona.jpg" alt="Fiona portrait" loading="lazy">
+        <h3>Fiona</h3>
+        <p>Beauty, skincare and feminine lifestyle.</p>
+        <button class="btn btn-small enquire" data-talent="Fiona">Enquire with Fiona</button>
+      </article>
+      <article class="card talent-card">
+        <img src="assets/images/nene.jpg" alt="Nene portrait" loading="lazy">
+        <h3>Nene</h3>
+        <p>Fashion, food and everyday products.</p>
+        <button class="btn btn-small enquire" data-talent="Nene">Enquire with Nene</button>
+      </article>
+      <article class="card talent-card">
+        <img src="assets/images/mark.jpg" alt="Mark portrait" loading="lazy">
+        <h3>Mark</h3>
+        <p>Technology and gadgets.</p>
+        <button class="btn btn-small enquire" data-talent="Mark">Enquire with Mark</button>
+      </article>
+      <article class="card talent-card">
+        <img src="assets/images/lawson.jpg" alt="Lawson portrait" loading="lazy">
+        <h3>Lawson</h3>
+        <p>Business, education and professional brands.</p>
+        <button class="btn btn-small enquire" data-talent="Lawson">Enquire with Lawson</button>
+      </article>
+    </div>
+  </section>
 
-    <section class="section pricing" id="pricing"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Packages &amp; production</div><h2>Choose the format.<br>Build the impact.</h2></div><p>Clear packages for social-first spokesperson content and cinematic brand storytelling. Final delivery details are confirmed before production.</p></div>
-      <div class="pricing-controls" aria-label="Pricing options">
-        <div class="pricing-tabs" role="tablist" aria-label="Pricing category">
-          <button class="pricing-tab active" id="ugcTab" type="button" role="tab" aria-selected="true" aria-controls="ugcPanel" data-category="UGC & Virtual Spokesperson">UGC &amp; Virtual Spokesperson</button>
-          <button class="pricing-tab" id="cinematicTab" type="button" role="tab" aria-selected="false" aria-controls="cinematicPanel" data-category="Cinematic Storytelling Adverts">Cinematic Storytelling Adverts</button>
+  <!-- SELECTED WORK -->
+  <section class="section" id="work">
+    <p class="eyebrow">Selected work</p>
+    <h2>Finished films, not promises</h2>
+    <p class="section-lede">Every piece below is a completed Active Virtual production. Independent studio demonstrations and concept projects are labelled as such &mdash; they are not commissioned client work, and any third-party products shown remain the property of their owners, with no affiliation or endorsement implied.</p>
+    <div class="work-grid">
+      <article class="work-card">
+        <video controls playsinline preload="metadata" poster="assets/images/poster-nene-fashion.jpg" aria-label="Nene fashion UGC demonstration video">
+          <source src="assets/videos/nene-fashion-ugc.mp4" type="video/mp4">
+        </video>
+        <div class="work-meta">
+          <span class="badge">Studio demonstration</span>
+          <h3>Nene &mdash; Fashion UGC</h3>
+          <p>AI UGC video &middot; 0:18 &middot; Independent demonstration</p>
+          <button class="btn btn-small enquire" data-service="AI UGC Video" data-talent="Nene" data-duration="15-20 seconds">Make one like this</button>
         </div>
-        <div class="currency-switch" role="group" aria-label="Currency">
-          <button class="currency-btn active" type="button" data-currency="NGN" aria-pressed="true">NGN</button>
-          <button class="currency-btn" type="button" data-currency="USD" aria-pressed="false">USD</button>
+      </article>
+      <article class="work-card">
+        <video controls playsinline preload="metadata" poster="assets/images/poster-fiona-beauty.jpg" aria-label="Fiona beauty UGC demonstration video">
+          <source src="assets/videos/fiona-beauty-ugc.mp4" type="video/mp4">
+        </video>
+        <div class="work-meta">
+          <span class="badge">Studio demonstration</span>
+          <h3>Fiona &mdash; Beauty UGC</h3>
+          <p>AI UGC video &middot; 0:30 &middot; Independent demonstration, not affiliated with or endorsed by the featured brand</p>
+          <button class="btn btn-small enquire" data-service="AI UGC Video" data-talent="Fiona" data-duration="30 seconds">Make one like this</button>
         </div>
-      </div>
-      <div class="pricing-panel" id="ugcPanel" role="tabpanel" aria-labelledby="ugcTab">
-        <div class="price-grid ugc-grid">
-          <article class="price-card"><span class="eyebrow">UGC video</span><h3>15–20 seconds</h3><div class="price" data-ngn="₦30,000" data-usd="$20">₦30,000</div><p>One spokesperson video up to 20 seconds.</p><a class="btn btn-outline order-link" data-package="15–20 seconds" href="#contact">Enquire about this</a></article>
-          <article class="price-card"><span class="eyebrow">UGC video</span><h3>30 seconds</h3><div class="price" data-ngn="₦45,000" data-usd="$30">₦45,000</div><p>One spokesperson video up to 30 seconds.</p><a class="btn btn-outline order-link" data-package="30 seconds" href="#contact">Enquire about this</a></article>
-          <article class="price-card"><span class="eyebrow">UGC video</span><h3>45 seconds</h3><div class="price" data-ngn="₦60,000" data-usd="$40">₦60,000</div><p>One spokesperson video up to 45 seconds.</p><a class="btn btn-outline order-link" data-package="45 seconds" href="#contact">Enquire about this</a></article>
-          <article class="price-card"><span class="eyebrow">UGC video</span><h3>60 seconds</h3><div class="price" data-ngn="₦75,000" data-usd="$50">₦75,000</div><p>One spokesperson video up to 60 seconds.</p><a class="btn btn-outline order-link" data-package="60 seconds" href="#contact">Enquire about this</a></article>
+      </article>
+      <article class="work-card">
+        <video controls playsinline preload="metadata" poster="assets/images/poster-mark-mutant-ears.jpg" aria-label="Mark Mutant Ears cinematic concept advert">
+          <source src="assets/videos/mark-mutant-ears.mp4" type="video/mp4">
+        </video>
+        <div class="work-meta">
+          <span class="badge">Concept project</span>
+          <h3>Mark &mdash; &ldquo;Mutant Ears&rdquo;</h3>
+          <p>Cinematic storytelling advertisement &middot; 0:30 &middot; Original concept project</p>
+          <button class="btn btn-small enquire" data-service="Cinematic Advertisement" data-talent="Mark" data-duration="30 seconds">Make one like this</button>
         </div>
-      </div>
-      <div class="pricing-panel" id="cinematicPanel" role="tabpanel" aria-labelledby="cinematicTab" hidden>
-        <div class="price-grid cinematic-grid">
-          <article class="price-card cinematic-card"><span class="eyebrow">30 seconds</span><h3>Cinematic advert</h3><div class="delivery">3–5 working days</div><ul class="concept-list">
-            <li><span class="concept-name">Client-provided concept/script</span><span class="concept-price" data-ngn="₦100,000" data-usd="$70">₦100,000</span><a class="concept-action order-link" data-package="30 seconds — Client-provided concept/script" data-price-ngn="₦100,000" data-price-usd="$70" href="#contact">Enquire</a></li>
-            <li><span class="concept-name">Collaborative concept</span><span class="concept-price" data-ngn="₦125,000" data-usd="$85">₦125,000</span><a class="concept-action order-link" data-package="30 seconds — Collaborative concept" data-price-ngn="₦125,000" data-price-usd="$85" href="#contact">Enquire</a></li>
-            <li><span class="concept-name">Original ACTIVE VIRTUAL concept</span><span class="concept-price" data-ngn="₦150,000" data-usd="$100">₦150,000</span><a class="concept-action order-link" data-package="30 seconds — Original ACTIVE VIRTUAL concept" data-price-ngn="₦150,000" data-price-usd="$100" href="#contact">Enquire</a></li>
-          </ul></article>
-          <article class="price-card cinematic-card featured"><span class="popular">Popular duration</span><h3>Cinematic advert</h3><div class="delivery">45 seconds · 4–7 working days</div><ul class="concept-list">
-            <li><span class="concept-name">Client-provided concept/script</span><span class="concept-price" data-ngn="₦140,000" data-usd="$95">₦140,000</span><a class="concept-action order-link" data-package="45 seconds — Client-provided concept/script" data-price-ngn="₦140,000" data-price-usd="$95" href="#contact">Enquire</a></li>
-            <li><span class="concept-name">Collaborative concept</span><span class="concept-price" data-ngn="₦165,000" data-usd="$110">₦165,000</span><a class="concept-action order-link" data-package="45 seconds — Collaborative concept" data-price-ngn="₦165,000" data-price-usd="$110" href="#contact">Enquire</a></li>
-            <li><span class="concept-name">Original ACTIVE VIRTUAL concept</span><span class="concept-price" data-ngn="₦190,000" data-usd="$125">₦190,000</span><a class="concept-action order-link" data-package="45 seconds — Original ACTIVE VIRTUAL concept" data-price-ngn="₦190,000" data-price-usd="$125" href="#contact">Enquire</a></li>
-          </ul></article>
-          <article class="price-card cinematic-card"><span class="eyebrow">60 seconds</span><h3>Cinematic advert</h3><div class="delivery">5–10 working days</div><ul class="concept-list">
-            <li><span class="concept-name">Client-provided concept/script</span><span class="concept-price" data-ngn="₦180,000" data-usd="$120">₦180,000</span><a class="concept-action order-link" data-package="60 seconds — Client-provided concept/script" data-price-ngn="₦180,000" data-price-usd="$120" href="#contact">Enquire</a></li>
-            <li><span class="concept-name">Collaborative concept</span><span class="concept-price" data-ngn="₦210,000" data-usd="$135">₦210,000</span><a class="concept-action order-link" data-package="60 seconds — Collaborative concept" data-price-ngn="₦210,000" data-price-usd="$135" href="#contact">Enquire</a></li>
-            <li><span class="concept-name">Original ACTIVE VIRTUAL concept</span><span class="concept-price" data-ngn="₦225,000" data-usd="$150">₦225,000</span><a class="concept-action order-link" data-package="60 seconds — Original ACTIVE VIRTUAL concept" data-price-ngn="₦225,000" data-price-usd="$150" href="#contact">Enquire</a></li>
-          </ul></article>
+      </article>
+      <article class="work-card">
+        <video controls playsinline preload="metadata" poster="assets/images/poster-fashion-campaign.jpg" aria-label="Multi-model fashion campaign featuring five women">
+          <source src="assets/videos/multi-model-fashion-campaign.mp4" type="video/mp4">
+        </video>
+        <div class="work-meta">
+          <span class="badge">Studio demonstration</span>
+          <h3>Multi-Model Fashion Campaign</h3>
+          <p>Fashion and lifestyle campaign &middot; 0:48 &middot; Five different women, five different styles &mdash; 45-second campaign film with the Active Virtual brand ending. Independent studio demonstration</p>
+          <button class="btn btn-small enquire" data-service="Fashion and Lifestyle Campaign" data-duration="45 seconds">Make one like this</button>
         </div>
-      </div>
-      <p class="fineprint">Cinematic advert prices are introductory starting prices. More complex productions receive custom quotations. UGC delivery timelines are agreed per order.</p>
-      <div class="pricing-terms">
-        <span>Two revision rounds</span>
-        <span>70% deposit before production commences</span>
-        <span>30% balance before final watermark-free delivery</span>
-        <span>Watermarked previews for client review</span>
-        <span>Client portfolio permissions are agreed separately</span>
-      </div>
-    </div></section>
+      </article>
+    </div>
+  </section>
 
-    <section class="section" id="testimonials"><div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">Client feedback</div><h2>What Brands Say About Us</h2></div></div>
-      <div class="testimonials-empty"><h3>Your story could be featured here.</h3><p>We look forward to sharing the experiences of brands we work with. Approved client testimonials will appear here.</p></div>
-      <div class="testimonials-action"><a class="btn btn-primary" href="https://forms.gle/HgeZQ2ARLiw9epRu7" target="_blank" rel="noopener noreferrer">Leave a Review ↗</a></div>
-    </div></section>
+  <!-- PRICING -->
+  <section class="section" id="pricing">
+    <p class="eyebrow">Pricing</p>
+    <h2>Clear prices, before we talk</h2>
+    <div class="pricing-controls">
+      <div class="toggle" role="group" aria-label="Currency">
+        <button id="currencyNgn" class="toggle-btn is-active" aria-pressed="true">NGN &#8358;</button>
+        <button id="currencyUsd" class="toggle-btn" aria-pressed="false">USD $</button>
+      </div>
+      <div class="toggle" role="group" aria-label="Price list">
+        <button id="tabUgc" class="toggle-btn is-active" aria-pressed="true">AI UGC Videos</button>
+        <button id="tabCinematic" class="toggle-btn" aria-pressed="false">Cinematic Adverts</button>
+      </div>
+    </div>
 
-    <section class="section" id="contact"><div class="wrap contact-grid"><div class="contact-copy"><div class="eyebrow">Let's create something</div><h2>Your next campaign starts here.</h2><p>Tell us what you're building, what you're selling and the kind of content you need. We'll reply with the best next step and a clear quote.</p><p class="muted">Lagos, Nigeria · Working with brands worldwide</p><a class="btn btn-primary contact-review" href="https://forms.gle/HgeZQ2ARLiw9epRu7" target="_blank" rel="noopener noreferrer">Leave a Review ↗</a></div>
-      <form class="contact-form" id="briefForm">
-        <div class="field"><label for="name">Your name</label><input id="name" name="name" placeholder="Full name" required></div>
-        <div class="field"><label for="brand">Brand / business</label><input id="brand" name="brand" placeholder="Your brand name" required></div>
-        <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@brand.com" required></div>
-        <div class="field"><label for="service">What do you need?</label><select id="service" name="service"><option>UGC &amp; Virtual Spokesperson</option><option>Cinematic Storytelling Adverts</option><option>Virtual brand ambassador</option><option>Monthly content package</option><option>Exclusive talent enquiry</option><option>Agency / white-label partnership</option></select></div>
-        <div class="field"><label for="details">Tell us about your project</label><textarea id="details" name="details" placeholder="Product, audience, number of videos, deadline..."></textarea></div>
-        <button class="btn btn-primary" type="submit">Send project enquiry ↗</button>
-        <p class="fineprint" id="formNote">This form will open a WhatsApp enquiry once you add your business number in the website settings.</p>
-      </form>
-    </div></section>
-  </main>
-  <footer class="footer"><div class="wrap footer-inner"><a class="logo" href="#home">ACTIVE<span>.</span> VIRTUAL</a><span>Virtual talent. Real brand impact.</span><a class="footer-review" href="https://forms.gle/HgeZQ2ARLiw9epRu7" target="_blank" rel="noopener noreferrer">Leave a review ↗</a><span>© <span id="year">2026</span> ACTIVE VIRTUAL</span></div></footer>
-  <script>
-    // SETUP: Replace the placeholder with your WhatsApp number in international format, digits only.
-    // Example for a Nigerian number: 2348012345678 (do not include +, spaces or leading 0).
-    const WHATSAPP_NUMBER = '2348134835633';
-    const menuBtn = document.getElementById('menuBtn');
-    const navLinks = document.getElementById('navLinks');
-    let selectedCategory='UGC & Virtual Spokesperson';
-    let selectedCurrency='NGN';
-    menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
-    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
-    document.getElementById('year').textContent = new Date().getFullYear();
-    function updatePricing(){
-      document.querySelectorAll('[data-ngn][data-usd]').forEach(el=>{
-        el.textContent=el.dataset[selectedCurrency.toLowerCase()];
-      });
-      document.querySelectorAll('.order-link').forEach(link=>{
-        if(!link.dataset.basePackage){link.dataset.basePackage=link.dataset.package;}
-        let basePackage=link.dataset.basePackage;
-        let price;
-        if(link.dataset.priceNgn&&link.dataset.priceUsd){
-          price=selectedCurrency==='NGN'?link.dataset.priceNgn:link.dataset.priceUsd;
-        }else{
-          const priceEl=link.closest('.price-card').querySelector('.price');
-          price=selectedCurrency==='NGN'?priceEl.dataset.ngn:priceEl.dataset.usd;
-        }
-        link.dataset.package=basePackage+' — '+price+' — '+selectedCurrency;
-      });
-    }
-    document.querySelectorAll('.pricing-tab').forEach(tab=>{
-      tab.addEventListener('click',()=>{
-        document.querySelectorAll('.pricing-tab').forEach(item=>{
-          item.classList.toggle('active',item===tab);
-          item.setAttribute('aria-selected',String(item===tab));
-        });
-        const isUgC=tab.dataset.category==='UGC & Virtual Spokesperson';
-        selectedCategory=tab.dataset.category;
-        document.getElementById('ugcPanel').hidden=!isUgC;
-        document.getElementById('cinematicPanel').hidden=isUgC;
-        document.getElementById('service').value=selectedCategory;
-        updatePricing();
-      });
-    });
-    document.querySelectorAll('.currency-btn').forEach(button=>{
-      button.addEventListener('click',()=>{
-        selectedCurrency=button.dataset.currency;
-        document.querySelectorAll('.currency-btn').forEach(item=>{
-          item.classList.toggle('active',item===button);
-          item.setAttribute('aria-pressed',String(item===button));
-        });
-        updatePricing();
-      });
-    });
-    document.querySelectorAll('.order-link').forEach(link=>{
-      link.addEventListener('click',()=>{
-        document.getElementById('service').value=selectedCategory;
-        document.getElementById('details').value='I am interested in: '+link.dataset.package+'. Please share the next steps.';
-      });
-    });
-    updatePricing();
-    document.getElementById('briefForm').addEventListener('submit',function(e){
-      e.preventDefault();
-      if(WHATSAPP_NUMBER.includes('YOURNUMBER')){alert('Website setup needed: add your WhatsApp number in the WHATSAPP_NUMBER setting near the bottom of index.html, then try again.');return;}
-      const data=new FormData(this);
-      const message=[
-        'Hello ACTIVE VIRTUAL, I would like to discuss a project.',
-        'Name: '+data.get('name'),
-        'Brand: '+data.get('brand'),
-        'Email: '+data.get('email'),
-        'Service: '+data.get('service'),
-        'Project details: '+(data.get('details')||'Not provided')
-      ].join('\n');
-      window.open('https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(message),'_blank','noopener');
-    });
-  </script>
+    <div id="panelUgc" class="price-grid">
+      <article class="price-card">
+        <h3>15&ndash;20 seconds</h3>
+        <p class="price" data-ngn="&#8358;30,000" data-usd="$20">&#8358;30,000</p>
+        <p>One virtual personality, one product story.</p>
+        <button class="btn btn-small enquire" data-service="AI UGC Video" data-duration="15-20 seconds" data-price-ngn="&#8358;30,000" data-price-usd="$20">Enquire about 15&ndash;20 seconds</button>
+      </article>
+      <article class="price-card">
+        <h3>30 seconds</h3>
+        <p class="price" data-ngn="&#8358;45,000" data-usd="$30">&#8358;45,000</p>
+        <p>Room to demonstrate, not just show.</p>
+        <button class="btn btn-small enquire" data-service="AI UGC Video" data-duration="30 seconds" data-price-ngn="&#8358;45,000" data-price-usd="$30">Enquire about 30 seconds</button>
+      </article>
+      <article class="price-card">
+        <h3>45 seconds</h3>
+        <p class="price" data-ngn="&#8358;60,000" data-usd="$40">&#8358;60,000</p>
+        <p>A fuller story with a stronger close.</p>
+        <button class="btn btn-small enquire" data-service="AI UGC Video" data-duration="45 seconds" data-price-ngn="&#8358;60,000" data-price-usd="$40">Enquire about 45 seconds</button>
+      </article>
+      <article class="price-card">
+        <h3>60 seconds</h3>
+        <p class="price" data-ngn="&#8358;75,000" data-usd="$50">&#8358;75,000</p>
+        <p>The complete pitch in one film.</p>
+        <button class="btn btn-small enquire" data-service="AI UGC Video" data-duration="60 seconds" data-price-ngn="&#8358;75,000" data-price-usd="$50">Enquire about 60 seconds</button>
+      </article>
+    </div>
+
+    <div id="panelCinematic" class="price-table-wrap" hidden>
+      <p class="section-lede">Introductory cinematic pricing depends on duration and who creates the concept. The number of characters, scenes and locations depends on the approved creative brief. Complex productions receive a custom quotation.</p>
+      <table class="price-table">
+        <thead>
+          <tr><th scope="col">Duration</th><th scope="col">Your script</th><th scope="col">Collaborative concept</th><th scope="col">Original concept by us</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">30 seconds</th>
+            <td><span data-ngn="&#8358;100,000" data-usd="$70">&#8358;100,000</span><button class="btn btn-small enquire" data-service="Cinematic Advertisement" data-duration="30 seconds" data-concept="Client-supplied script" data-price-ngn="&#8358;100,000" data-price-usd="$70">Enquire</button></td>
+            <td><span data-ngn="&#8358;125,000" data-usd="$85">&#8358;125,000</span><button class="btn btn-small enquire" data-service="Cinematic Advertisement" data-duration="30 seconds" data-concept="Collaborative concept" data-price-ngn="&#8358;125,000" data-price-usd="$85">Enquire</button></td>
+            <td><span data-ngn="&#8358;150,000" data-usd="$100">&#8358;150,000</span><button class="btn btn-small enquire" data-service="Cinematic Advertisement" data-duration="30 seconds" data-concept="Original concept" data-price-ngn="&#8358;150,000" data-price-usd="$100">Enquire</button></td>
+          </tr>
+          <tr>
+            <th scope="row">45 seconds</th>
+            <td><span data-ngn="&#8358;140,000" data-usd="$95">&#8358;140,000</span><button class="btn btn-small enquire" data-service="Cinematic Advertisement" data-duration="45 seconds" data-concept="Client-supplied script" data-price-ngn="&#8358;140,000" data-price-usd="$95">Enquire</button></td>
+            <td><span data-ngn="&#8358;165,000" data-usd="$110">&#8358;165,000</span><button class="btn btn-small enquire" data-service="Cinematic Advertisement" data-duration="45 seconds" data-concept="Collaborative concept" data-price-ngn="&#8358;165,000" data-price-usd="$110">Enquire</button></td>
+            <td><span data-ngn="&#8358;190,000" data-usd="$125">&#8358;190,000</span><button class="btn btn-small enquire" data-service="Cinematic Advertisement" data-duration="45 seconds" data-concept="Original concept" data-price-ngn="&#8358;190,000" data-price-usd="$125">Enquire</button></td>
+          </tr>
+          <tr>
+            <th scope="row">60 seconds</th>
+            <td><span data-ngn="&#8358;180,000" data-usd="$120">&#8358;180,000</span><button class="btn btn-small enquire" data-service="Cinematic Advertisement" data-duration="60 seconds" data-concept="Client-supplied script" data-price-ngn="&#8358;180,000" data-price-usd="$120">Enquire</button></td>
+            <td><span data-ngn="&#8358;210,000" data-usd="$135">&#8358;210,000</span><button class="btn btn-small enquire" data-service="Cinematic Advertisement" data-duration="60 seconds" data-concept="Collaborative concept" data-price-ngn="&#8358;210,000" data-price-usd="$135">Enquire</button></td>
+            <td><span data-ngn="&#8358;225,000" data-usd="$150">&#8358;225,000</span><button class="btn btn-small enquire" data-service="Cinematic Advertisement" data-duration="60 seconds" data-concept="Original concept" data-price-ngn="&#8358;225,000" data-price-usd="$150">Enquire</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="terms">
+      <h3>How payment and delivery work</h3>
+      <ul>
+        <li>70% deposit before production begins; 30% balance before final watermark-free delivery.</li>
+        <li>Two revision rounds included.</li>
+        <li>Previews are watermarked until final payment.</li>
+        <li>You confirm you hold the rights to any products, scripts, logos or materials you supply.</li>
+        <li>Complex productions are quoted individually from the approved creative brief.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section reviews">
+    <p class="eyebrow">Reviews</p>
+    <h2>Worked with Active Virtual?</h2>
+    <p class="section-lede">We would love to hear how it went. Your review helps other brands choose with confidence.</p>
+    <a class="btn btn-primary" href="https://forms.gle/HgeZQ2ARLiw9epRu7" target="_blank" rel="noopener">Leave a review</a>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <p class="eyebrow">Contact</p>
+    <h2>Tell us about your brand</h2>
+    <p class="section-lede">Choose what you need below and send it by WhatsApp or email &mdash; your selections travel with the message, so we can reply with the right next step.</p>
+    <form id="enquiryForm" class="enquiry-form">
+      <label>Your name <input type="text" id="fieldName" autocomplete="name" placeholder="Your name"></label>
+      <label>Brand / company <input type="text" id="fieldBrand" autocomplete="organization" placeholder="Brand or company"></label>
+      <label>Service
+        <select id="fieldService">
+          <option value="">Select a service</option>
+          <option>AI UGC Video</option>
+          <option>Virtual Brand Spokesperson</option>
+          <option>Cinematic Advertisement</option>
+          <option>Fashion and Lifestyle Campaign</option>
+        </select>
+      </label>
+      <label>Preferred talent
+        <select id="fieldTalent">
+          <option value="">No preference yet</option>
+          <option>Fiona</option>
+          <option>Nene</option>
+          <option>Mark</option>
+          <option>Lawson</option>
+        </select>
+      </label>
+      <label>Video duration
+        <select id="fieldDuration">
+          <option value="">Select a duration</option>
+          <option>15-20 seconds</option>
+          <option>30 seconds</option>
+          <option>45 seconds</option>
+          <option>60 seconds</option>
+        </select>
+      </label>
+      <label>Cinematic concept type
+        <select id="fieldConcept">
+          <option value="">Not applicable / not sure yet</option>
+          <option>Client-supplied script</option>
+          <option>Collaborative concept</option>
+          <option>Original concept</option>
+        </select>
+      </label>
+      <label class="wide">Tell us about the product or idea
+        <textarea id="fieldDetails" rows="4" placeholder="What are we selling, and who is it for?"></textarea>
+      </label>
+      <div class="form-actions wide">
+        <button type="button" class="btn btn-primary" id="sendWhatsApp">Send by WhatsApp</button>
+        <button type="button" class="btn btn-ghost" id="sendEmail">Send by email</button>
+      </div>
+    </form>
+    <div class="direct-contact">
+      <a href="https://wa.me/2348134835633" target="_blank" rel="noopener">WhatsApp: +234 813 483 5633</a>
+      <a href="mailto:hello.activevirtual@gmail.com">hello.activevirtual@gmail.com</a>
+      <a href="https://www.instagram.com/faithyusuf.ai/" target="_blank" rel="noopener">Instagram: @faithyusuf.ai</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p class="brand">ACTIVE<span>VIRTUAL</span></p>
+  <p>Virtual Influencer and AI Creative Agency &mdash; Virtual talent. Real brand impact.</p>
+  <p>&copy; <span id="year">2026</span> Active Virtual. Selected work includes independent studio demonstrations and concept projects; third-party products remain their owners&rsquo; property.</p>
+</footer>
+
+<script src="js/main.js"></script>
 </body>
 </html>

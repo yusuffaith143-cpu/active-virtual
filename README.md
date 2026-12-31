@@ -41,8 +41,6 @@ in this folder) to view it exactly as it would deploy.
   concept type and displayed price into the WhatsApp/email message.
 - Moving headline under the hero; pauses on hover/touch and stops under
   reduced-motion settings.
-- Slim "Preview for Cindy's approval — not live yet" banner retained until
-  deployment is approved. Remove that one banner line when publishing.
 
 ## Verification performed (31 Dec 2026)
 
@@ -65,5 +63,5 @@ in this folder) to view it exactly as it would deploy.
 
 1. Cindy and her creative partner approve this exact version first.
 2. Connect GitHub and back up the existing live website source before any change.
-3. Only then deploy these files to GitHub Pages, removing the preview banner,
-   and read back the published site to verify.
+3. Only then deploy these files to GitHub Pages and read back the published
+   site to verify.
